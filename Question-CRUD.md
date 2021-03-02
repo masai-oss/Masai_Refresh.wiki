@@ -54,7 +54,7 @@
 POST `/api/question/addQuestion/:topic`
 
 PARAMS 
-* Header: 
+* Header: `Bearer Token`
 * Body: `Any One of Question Structure`
 
 RESPONSE 
@@ -80,6 +80,9 @@ Failure : (Status code : 400)
 # Get Question By Id
 
 GET `/api/question/getQuestionById/:topic/:id`
+
+PARAMS 
+* Header: `Bearer Token`
 
 RESPONSE 
 
