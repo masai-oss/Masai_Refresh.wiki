@@ -6,7 +6,7 @@
       "type":"SHORT",
       "statement":"What is the difference between `canvas` and `svg`?",
       "answer":"* SVG has better scalability. So it can be printed with high quality at any resolution.\n* Canvas has poor scalability. 
-               Hence it is not suitable for printing on higher resolution",
+               Hence it is not suitable for printing on the higher resolution",
       "explanation": ""
     }
 ```
@@ -55,11 +55,12 @@ POST `/api/question/addQuestion/:topic`
 
 PARAMS 
 * Header: `Bearer Token`
-* Body: `Any One of Question Structure`
+* Params: `Topic`
+* Body: `Any One of Question Structure (MCQ || TF || SHORT)`
 
 RESPONSE 
 
-Success : (Status Code : 200)
+Success : (Status Code: 200)
 ```
     { 
        error: false, 
@@ -67,7 +68,7 @@ Success : (Status Code : 200)
     }
 ```
 
-Failure : (Status code : 400)
+Failure : (Status code: 400)
 ```
     {
       error: true,
@@ -77,24 +78,26 @@ Failure : (Status code : 400)
 ```
 
 
-# Get Question By Id
+# Get Question By Topic and Id
 
 GET `/api/question/getQuestionById/:topic/:id`
 
 PARAMS 
 * Header: `Bearer Token`
+* Params: `Topic, Id`
 
 RESPONSE 
 
-Success : (Status Code : 200)
+Success : (Status Code: 200)
 ```
     { 
        error: false, 
-       message: "Question added Successfully" 
+       message: "Question found successfully",
+       question: question(SHORT || TF || MCQ) 
     }
 ```
 
-Failure : (Status code : 400)
+Failure : (Status code: 400)
 ```
     {
       error: true,
@@ -103,7 +106,110 @@ Failure : (Status code : 400)
     }
 ```
 
-# getQuestionByTopic
-# updateQuestion
-# deleteQuestion
-# getAllQuestion
+# Get Questions By Topic
+GET `/api/question/getAllQuestionByTopic/:topic`
+
+* Get all Question in the Topic
+
+PARAMS 
+* Header: `Bearer Token`
+* Params: `Topic`
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+    { 
+       error: false, 
+       message: "Question found successfully",
+       question: question(SHORT && TF && MCQ) 
+    }
+```
+
+Failure : (Status code: 400)
+```
+    {
+      error: true,
+      message: "Something Went Wrong",
+      reason: err,
+    }
+```
+
+# Update Question
+
+PATCH `/api/question/updateQuestion/:topic/:id`
+
+PARAMS
+* Header: `Bearer Token`
+* Params: `Topic`
+* Body: `Any One of Question Structure (MCQ || TF || SHORT)`
+
+
+Success : (Status Code: 200)
+```
+    { 
+       error: false, 
+       message: " `Topic` Question updated Successfully"
+       question: question(SHORT || TF || MCQ)
+    }
+```
+
+Failure : (Status code: 400)
+```
+    {
+      error: true,
+      message: "Something Went Wrong",
+      reason: err,
+    }
+```
+
+
+# Delete Question
+DELETE `api/question/deleteQuestion/:topic/:id`
+
+* Header: `Bearer Token`
+* Params: `Topic, Id`
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+    { 
+       error: false, 
+       message: " `Topic` Question deleted successfully",
+    }
+```
+
+Failure : (Status code: 400)
+```
+    {
+      error: true,
+      message: "Something Went Wrong",
+      reason: err,
+    }
+```
+
+# Get All Questions
+GET `/api/question/getAllQuestions`
+
+* Header: `Bearer Token`
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+    { 
+      error: false,
+      message: "Successfully got Questions",
+      questions: [{name: Topic, questions: question(SHORT && TF && MCQ)}],
+    }
+```
+
+Failure : (Status code: 400)
+```
+    {
+      error: true,
+      message: "Something Went Wrong",
+      reason: err,
+    }
+```
