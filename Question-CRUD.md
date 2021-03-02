@@ -1,1 +1,6 @@
-Question CRUD
+# addQuestion
+# getQuestionById
+# getQuestionByTopic
+# updateQuestion
+# deleteQuestion
+# getAllQuestion
