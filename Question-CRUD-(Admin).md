@@ -1,5 +1,7 @@
 # Question Structure
 
+### All the API can only be accessed by Admin
+
 * Short Question
 ```
    {
