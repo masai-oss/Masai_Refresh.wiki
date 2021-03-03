@@ -53,7 +53,7 @@
 
 
 # Add Question
-POST `/api/question/addQuestion/:topic`
+POST `/api/question/create/:topic`
 
 PARAMS 
 * Header: `Bearer Token`
@@ -82,7 +82,7 @@ Failure : (Status code: 400)
 
 # Get Question By Topic and Id
 
-GET `/api/question/getQuestionById/:topic/:id`
+GET `/api/question/byId/:topic/:id`
 
 PARAMS 
 * Header: `Bearer Token`
@@ -109,7 +109,7 @@ Failure : (Status code: 400)
 ```
 
 # Get Questions By Topic
-GET `/api/question/getAllQuestionByTopic/:topic`
+GET `/api/question/byTopic/:topic`
 
 * Get all Question in the Topic
 
@@ -139,7 +139,7 @@ Failure : (Status code: 400)
 
 # Update Question
 
-PATCH `/api/question/updateQuestion/:topic/:id`
+PATCH `/api/question/update/:topic/:id`
 
 PARAMS
 * Header: `Bearer Token`
@@ -167,7 +167,7 @@ Failure : (Status code: 400)
 
 
 # Delete Question
-DELETE `api/question/deleteQuestion/:topic/:id`
+DELETE `api/question/delete/:topic/:id`
 
 * Header: `Bearer Token`
 * Params: `Topic, Id`
@@ -192,7 +192,7 @@ Failure : (Status code: 400)
 ```
 
 # Get All Questions
-GET `/api/question/getAllQuestions`
+GET `/api/question/all`
 
 * Header: `Bearer Token`
 
