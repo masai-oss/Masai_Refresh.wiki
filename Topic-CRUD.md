@@ -132,3 +132,36 @@ Failure : (Status code: 400) - When given wrong ID
     }
 }
 ```
+
+
+# Get Topic By Topic name
+GET `/api/topic/name/:name`
+
+* Params: 
+  * `name : <topic name>`
+
+* Header: 
+  * `Authorization: Bearer <Token>`
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+{
+    "error": false,
+    "data": {
+        "questions": [],
+        "_id": "603f97b5177f3ff20c119f05",
+        "name": "HTML",
+        "icon": "./path"
+    }
+}
+```
+
+Failure : (Status code: 404) - When given wrong name
+```
+{
+    "error": true,
+    "message": "Given topic name does not exist"
+}
+```
