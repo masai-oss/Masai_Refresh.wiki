@@ -169,6 +169,7 @@ Failure : (Status code: 400)
 # Delete Question
 DELETE `api/question/delete/:topic/:id`
 
+PARAMS
 * Header: `Bearer Token`
 * Params: `Topic, Id`
 
@@ -192,19 +193,53 @@ Failure : (Status code: 400)
 ```
 
 # Get All Questions
-GET `/api/question/all`
+GET `/api/question/all/?page=1&limit=5`
 
+PARAMS
 * Header: `Bearer Token`
+* Query: `Page, Limit`
+
+* Default Value Page = 1 Limit = 10
 
 RESPONSE 
 
 Success : (Status Code: 200)
 ```
-    { 
-      error: false,
-      message: "Successfully got Questions",
-      questions: [{name: Topic, questions: question(SHORT && TF && MCQ)}],
+    {
+    "error": false,
+    "message": "Successfully got Questions",
+    "questions": {
+        "limit": 1,
+        "totalCount": 4,
+        "maxPage": 4,
+        "currentPage": 2,
+        "next": {
+            "page": 3,
+            "limit": 1
+        },
+        "prev": {
+            "page": 1,
+            "limit": 1
+        },
+        "current": [
+            {
+                "stats": {
+                    "alloted": 0,
+                    "skipped": 0,
+                    "correct": 0,
+                    "wrong": 0
+                },
+                "type":"SHORT",
+                "statement":"What is the difference between `canvas` and `svg`?",
+                "answer":"* SVG has better scalability. So it can be printed with high quality at any resolution.\n* 
+                 Canvas has poor scalability.  Hence it is not suitable for printing on the higher resolution",
+                "explanation": "",
+                "id": "928b2308-0868-4b6b-b538-048d8be31c20",
+                "topic": "HTML"
+            }
+        ]
     }
+}
 ```
 
 Failure : (Status code: 400)
