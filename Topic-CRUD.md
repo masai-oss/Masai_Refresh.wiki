@@ -1,7 +1,8 @@
 # Get All Topics
 GET `/api/topic/`
 
-* Header: `Bearer Token`
+* Header: 
+  * `Authorization: Bearer <Token>`
 
 RESPONSE 
 
@@ -74,8 +75,11 @@ Success : (Status Code: 200)
 # Get Topic By ID
 GET `/api/topic/id/:id`
 
-* Params: id -> topic id
-* Header: `Bearer Token`
+* Params: 
+  * `id : <topic id>`
+
+* Header: 
+  * `Authorization: Bearer <Token>`
 
 RESPONSE 
 
