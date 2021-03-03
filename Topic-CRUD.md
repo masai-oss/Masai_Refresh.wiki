@@ -165,3 +165,186 @@ Failure : (Status code: 404) - When given wrong name
     "message": "Given topic name does not exist"
 }
 ```
+
+# Add a Topic
+POST `/api/topic/create`
+
+* Header: 
+  * `Authorization: Bearer <Token>`
+* Body
+```
+{
+    "name": "REACT",
+    "icon": "./path2"
+}
+```
+
+RESPONSE 
+Success : (Status Code: 200)
+```
+{
+    "error": false,
+    "message": "The topic has been created."
+}
+```
+FAILURE : (Status Code: 409) - If the topic name already exists
+```
+{
+    "error": true,
+    "message": "The topic cannot be created as it already exists."
+}
+```
+
+# Delete a Topic
+DELETE `/api/topic/:id`
+
+* Header: 
+  * `Authorization: Bearer <Token>`
+* Param
+  * `id: <topic_id>`
+
+
+RESPONSE 
+Success : (Status Code: 200)
+```
+{
+    "error": false,
+    "message": "The topic has been deleted"
+}
+```
+FAILURE : (Status Code: 404) - If the topic id does not exist
+```
+{
+    "error": true,
+    "message": "The Topic could not be deleted as the information provided could not match any record"
+}
+```
+FAILURE : (Status Code: 400) - When Topic name does not match the available Enums
+```
+{
+    "error": true,
+    "message": {
+        "errors": {
+            "name": {
+                "name": "ValidatorError",
+                "message": "`NEW` is not a valid enum value for path `name`.",
+                "properties": {
+                    "message": "`NEW` is not a valid enum value for path `name`.",
+                    "type": "enum",
+                    "enumValues": [
+                        "JAVASCRIPT",
+                        "CSS",
+                        "HTML",
+                        "DS_ALGO",
+                        "REACT",
+                        "EXPRESS",
+                        "MONGO_DB",
+                        "NODE_JS"
+                    ],
+                    "path": "name",
+                    "value": "NEW"
+                },
+                "kind": "enum",
+                "path": "name",
+                "value": "NEW"
+            }
+        },
+        "_message": "topics validation failed",
+        "name": "ValidationError",
+        "message": "topics validation failed: name: `NEW` is not a valid enum value for path `name`."
+    }
+}
+```
+
+# Edit a Topic
+PATCH `/api/topic/:id`
+
+* Header: 
+  * `Authorization: Bearer <Token>`
+* Param
+  * `id: <topic_id>`
+* Body
+```
+{
+    "icon" : "/path667"
+}
+```
+
+
+RESPONSE 
+Success : (Status Code: 200)
+```
+{
+    "error": false,
+    "message": "The topic has been updated"
+}
+```
+FAILURE : (Status Code: 400) - If the topic id does not exist
+```
+{
+    "error": true,
+    "message": {
+        "stringValue": "\"603fab3ae066580e7f71b0f\"",
+        "kind": "ObjectId",
+        "value": "603fab3ae066580e7f71b0f",
+        "path": "_id",
+        "reason": {}
+    }
+}
+```
+
+# Replace a Topic
+PUT `/api/topic/:id`
+
+* Header: 
+  * `Authorization: Bearer <Token>`
+* Param
+  * `id: <topic_id>`
+* Body
+```
+{
+    "name" : "DS_ALGO",
+    "icon" : "/path667"
+}
+```
+
+
+RESPONSE 
+Success : (Status Code: 200)
+```
+{
+    "error": false,
+    "message": "The topic has been replaced"
+}
+```
+FAILURE : (Status Code: 400) - If the topic id does not exist
+```
+{
+    "error": true,
+    "message": {
+        "stringValue": "\"603fab2de066580e7f71b0f\"",
+        "kind": "ObjectId",
+        "value": "603fab2de066580e7f71b0f",
+        "path": "_id",
+        "reason": {}
+    }
+}
+```
+FAILURE : (Status Code: 400) - Duplicate Topic Name
+```
+{
+    "error": true,
+    "message": {
+        "driver": true,
+        "name": "MongoError",
+        "index": 0,
+        "code": 11000,
+        "keyPattern": {
+            "name": 1
+        },
+        "keyValue": {
+            "name": "REACT"
+        }
+    }
+}
+```
