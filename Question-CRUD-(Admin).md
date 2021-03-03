@@ -80,13 +80,13 @@ Failure : (Status code: 400)
 ```
 
 
-# Get Question By Topic and Id
+# Get Question By Id
 
-GET `/api/question/byId/:topic/:id`
+GET `/api/question/byId/:id`
 
 PARAMS 
 * Header: `Bearer Token`
-* Params: `Topic, Id`
+* Params: `Id`
 
 RESPONSE 
 
