@@ -1,7 +1,6 @@
 # Get All Topics
 GET `/api/topic/`
 
-PARAMS 
 * Header: `Bearer Token`
 
 RESPONSE 
@@ -75,7 +74,7 @@ Success : (Status Code: 200)
 # Get Topic By ID
 GET `/api/topic/id/:id`
 
-PARAMS 
+* Params: id -> topic id
 * Header: `Bearer Token`
 
 RESPONSE 
