@@ -1,5 +1,3 @@
-# Topic CRUD
-
 # Get All Topics
 GET `/api/topic/`
 
