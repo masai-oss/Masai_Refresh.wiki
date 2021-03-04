@@ -42,7 +42,7 @@ Logout URL `/api/auth/logout`
 
 # Android
 
-# Store user info
+# Login and Store user info
 POST `api/auth/login_user`
 
 PARAMS
