@@ -50,12 +50,8 @@ PARAMS
 * Body
 ```
     {
-         "name":"masai",
-         "email":"masai@gmail.com",
-         "googleId":"105289873680637647577"
-         "profilePic":"https://lh3.googleusercontent.com/a-/AOh14GjiTkKxyNG10NjIhfuUsTJcRIne0j33RFWUZV1C=s96-c",
+       googleToken : googleToken
     }
-
 ```
 
 Success : (Status code - 200)
