@@ -66,10 +66,7 @@ Success : (Status code - 200)
     "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ",
     "user":{
                "_id":"4038g8986ac64fce3ac17a0a",
-               "name":"masai",
-               "email":"masai@gmail.com",
                "role":"user",
-               "profilePic":"https://lh3.googleusercontent.com/a-/AOh14GjiTkKxyNG10NjIhfuUsTJcRIne0j33RFWUZV1C=s96-c",
            }
 
 }
