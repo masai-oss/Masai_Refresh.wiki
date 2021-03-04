@@ -81,6 +81,6 @@ Error : (Status code - 401)
 {
     "authenticated":false,
     "error":true,
-    "message": "user has not been authenticated"
+    "message": error message
 }
 ```
