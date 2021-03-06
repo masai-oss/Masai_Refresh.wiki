@@ -7,7 +7,8 @@ PARAMS (Start Quiz)
 * Body: 
 ```
    {
-      "topic": "javascript"
+      "topic": "javascript",
+      "status" : "begin"
    }
 ```
 
@@ -18,7 +19,7 @@ PARAMS (Next Questions) `Before Requesting next question call Answer API`
 ```
    {
       quizId: "s0jdf-sld2f-w6ri-kmx8",
-      questionNo: "Next Question No",
+      status: "continue"
    }
 ```
 
