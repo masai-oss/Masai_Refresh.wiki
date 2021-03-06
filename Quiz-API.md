@@ -94,7 +94,7 @@ Failure : (Status code: 400)
 ```
 
 # Result
-POST `/api/quiz/result/:quizId`
+GET `/api/quiz/result/:quizId`
 
 PARAMS 
 * Header: `Bearer Token`
