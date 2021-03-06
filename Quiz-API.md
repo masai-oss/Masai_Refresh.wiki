@@ -69,6 +69,7 @@ PARAMS
       "topic": "javascript",
       "quizId": "s0jdf-sld2f-w6ri-kmx8",
       "questionId: "boiwe-56sd-sdf562-sf",
+      "type" : "SHORT || TF || MCQ",
       "answer": "(MCQ : option no, TF : True || False, SHORT : Response) if skipped send -1"
    }
 ```
