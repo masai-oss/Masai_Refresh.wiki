@@ -50,9 +50,11 @@ PARAMS
 * Body
 ```
     {
-       googleToken : googleToken //tokenId
+       googleToken : googleToken
     }
 ```
+
+* googleToken was tokenId given by google
 
 Success : (Status code - 200)
 ```
