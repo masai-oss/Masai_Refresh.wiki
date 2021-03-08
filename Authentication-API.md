@@ -50,7 +50,7 @@ PARAMS
 * Body
 ```
     {
-       googleToken : googleToken
+       googleToken : googleToken //tokenId
     }
 ```
 
