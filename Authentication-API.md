@@ -54,7 +54,7 @@ PARAMS
     }
 ```
 
-* googleToken was tokenId given by google
+* googleToken was `tokenId` given by google
 
 Success : (Status code - 200)
 ```
