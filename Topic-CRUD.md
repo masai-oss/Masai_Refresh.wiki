@@ -72,6 +72,49 @@ Success : (Status Code: 200)
 ```
 
 
+# Get Topics Summary
+GET `/api/topic/summary`
+
+* Header: 
+  * `Authorization: Bearer <Token>`
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+{
+    "error": false,
+    "data": [
+        {
+            "_id": "603fab1ce066580e7f71b0f2",
+            "name": "HTML",
+            "total_questions": 2
+        },
+        {
+            "_id": "603fab2de066580e7f71b0f3",
+            "name": "DS_ALGO",
+            "total_questions": 0
+        },
+        {
+            "_id": "603fab3ae066580e7f71b0f4",
+            "name": "CSS",
+            "total_questions": 1
+        },
+        {
+            "_id": "603fabc06ce2880fd2936475",
+            "name": "REACT",
+            "total_questions": 0
+        },
+        {
+            "_id": "603fb0b31eceff17197a18cf",
+            "name": "EXPRESS",
+            "total_questions": 1
+        }
+    ]
+}
+```
+
+
 # Get Topic By ID
 GET `/api/topic/id/:id`
 
