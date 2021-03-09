@@ -72,7 +72,7 @@ Success : (Status Code: 200)
 ```
 
 
-# Get Topics Summary
+# Get Topics Summary (USER)
 GET `/api/topic/summary`
 
 * Header: 
