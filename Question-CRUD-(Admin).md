@@ -144,7 +144,7 @@ PATCH `/api/question/update/:topic/:id`
 PARAMS
 * Header: `Bearer Token`
 * Params: `Topic`
-* Body: `Any One of Question Structure (MCQ || TF || SHORT)`
+* Body: `Any One of Question Structure (MCQ || TF || SHORT) and should pass the stats`
 
 
 Success : (Status Code: 200)
