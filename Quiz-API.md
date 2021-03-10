@@ -2,8 +2,7 @@
 POST `/api/attempt`
 
 PARAMS (Start Quiz)
-* Header: `Bearer Token`
-* PARAMS: `1`
+* Header: `Bearer <Token>`
 * Body: 
 ```
 {
