@@ -1,58 +1,50 @@
 # Start Attempt
-POST `/api/quiz/attempt/:questionNo`
+POST `/api/attempt`
 
 PARAMS (Start Quiz)
 * Header: `Bearer Token`
 * PARAMS: `1`
 * Body: 
 ```
-   {
-      "topic": "javascript",
-      "topicId" : 603fab3aet66580e7f71t0f4
-      "status" : "begin"
-   }
-```
-
-PARAMS (Next Questions) `Before Requesting next question call Answer API`
-* Header: `Bearer Token`
-* PARAMS: `Next Question No`
-* Body: 
-```
-   {
-      quizId: "s0jdf-sld2f-w6ri-kmx8",
-      status: "continue"
-   }
+{
+    "topic_id": "6047278673ec24bb3b12ebfd",
+    "size": 10    // default is 5. If only 5 is required, size is not required
+}
 ```
 
 RESPONSE 
 
 Success : (Status Code: 200)
 ```
-    { 
-       error: false, 
-       quizId: "s0jdf-sld2f-w6ri-kmx8"
-       total: 5,
-       current: "Question No",
-       question: one of (MCQ || TF || SHORT) Question
+{
+    "error": false,
+    "data": {
+        "questions": [
+            "6047cbdb791203d645acb097",
+            "6047cbdb791203d645acb094",
+            "6047cbdb791203d645acb070",
+            "6047cbdb791203d645acb05f",
+            "6047cbdb791203d645acb07c",
+            "6047cbdb791203d645acb073",
+            "6047cbdb791203d645acb061",
+            "6047cbdb791203d645acb093",
+            "6047cbdb791203d645acb099",
+            "6047cbdb791203d645acb08b"
+        ],
+        "attempt_id": "6048b70214799d9df0442bc3",
+        "submission_id": "60471ea5e8017b0654fef615"
     }
+}
 ```
 
 Failure : (Status code: 400)
-`If Answer API was not called before next question`
+`If wrong Topic ID is sent in body`
 
 ```
-    {
-      error: true,
-      message: "Record Answer before Moving to next question",
-    }
-```
-
-```
-    {
-      error: true,
-      message: "Something Went Wrong",
-      reason: err,
-    }
+{
+    "error": true,
+    "message": {}
+}
 ```
 
 
