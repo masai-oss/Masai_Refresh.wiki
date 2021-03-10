@@ -112,7 +112,7 @@ Success : (Status Code: 200)
                      "statement" :  one of (MCQ || TF || SHORT) Question,
                      "outcome" : (skipped/correct/wrong), "for MCQ || TF || SHORT"
                      "correct" : "answer", "for MCQ || TF || SHORT"
-                     "response" : "User Response for SHORT",
+                     "response" : "User Response for SHORT || TF || MCQ",
                   }
               ]
     }
