@@ -110,7 +110,7 @@ Success : (Status Code: 200)
        result:[
                   {
                      "statement" :  one of (MCQ || TF || SHORT) Question,
-                     "outcome" : (skipped/correct/wrong), "for MCQ || TF"
+                     "outcome" : (skipped/correct/wrong), "for MCQ || TF || SHORT"
                      "correct" : "answer", "for MCQ || TF || SHORT"
                      "response" : "User Response for SHORT",
                   }
