@@ -111,9 +111,9 @@ PARAMS
     "submission_id": "6048fcbcd7505905c146a8f1",
     "attempt_id": "60495586ac27797b8d3f40d5",
     "answer_type" : "MCQ",
-    "response" : "something", // short => -1 is not recorded
-    "selected" : 2, // Number => -1 if not recorded // Need only the index of the selected answer
-    "decision" : false // boolean => -1 if not recorded 
+    "response" : "something", // short => -1 is not recorded. Note: This is for SHORT type questions
+    "selected" : 2, // Number => -1 if not recorded // Need only the index of the selected answer. Note: This is for MCQ type questions
+    "decision" : false // boolean => -1 if not recorded. Note: This is for T/F type questions
 }
 ```
 
