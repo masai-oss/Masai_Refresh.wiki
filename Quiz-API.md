@@ -112,8 +112,8 @@ PARAMS
     "attempt_id": "60495586ac27797b8d3f40d5",
     "answer_type" : "MCQ",
     "response" : "something", // short => -1 is not recorded
-    "selected" : false, // boolean => -1 if not recorded
-    "decision" : 2 // Number => -1 if not recorded // Need only the index of the selected answer
+    "selected" : 2, // Number => -1 if not recorded // Need only the index of the selected answer
+    "decision" : false // boolean => -1 if not recorded 
 }
 ```
 
