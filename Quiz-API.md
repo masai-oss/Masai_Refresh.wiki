@@ -152,7 +152,7 @@ Success : (Status Code: 200)
        result:[
                   {
                      "statement" :  one of (MCQ || TF || SHORT) Question,
-                     "outcome" : (SKIPPED/CORRECT/WRONG), "for MCQ || TF || SHORT"
+                     "outcome" : (skipped/correct/wrong), "for MCQ || TF || SHORT"
                      "correct" : "answer", "for MCQ || TF || SHORT"
                      "response" : "User Response for SHORT || TF || MCQ if skipped will get Skipped",
                   }
