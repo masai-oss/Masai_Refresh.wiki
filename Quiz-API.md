@@ -113,7 +113,7 @@ PARAMS
     "answer_type" : "MCQ",
     "response" : "something", // short => -1 is not recorded
     "selected" : false, // boolean => -1 if not recorded
-    "decision" : 2 // Number => -1 if not recorded
+    "decision" : 2 // Number => -1 if not recorded // Need only the index of the selected answer
 }
 ```
 
