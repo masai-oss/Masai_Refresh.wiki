@@ -127,7 +127,7 @@ Success : (Status Code: 200)
 
 
 # Result
-GET `/api/attempt/result/:quizId`
+GET `/api/attempt/result/:attemptsId`
 
 PARAMS 
 * Header: `Bearer Token`
