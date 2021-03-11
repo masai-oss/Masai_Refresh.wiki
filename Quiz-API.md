@@ -110,8 +110,10 @@ PARAMS
 {
     "submission_id": "6048fcbcd7505905c146a8f1",
     "attempt_id": "60495586ac27797b8d3f40d5",
-    "answer_type" : 1,
-    "time" : 200
+    "answer_type" : "MCQ",
+    "response" : "something", // short => -1 is not recorded
+    "selected" : false, // boolean => -1 if not recorded
+    "decision" : 2 // Number => -1 if not recorded
 }
 ```
 
@@ -122,6 +124,14 @@ Success : (Status Code: 200)
 {
     "error": false,
     "message": "Record updated"
+}
+```
+
+Failure : (Status code: 400) - is isStatsUpdated is updated to true
+```
+{
+    "error": true,
+    "message": "Error: The Practice Quiz has ended"
 }
 ```
 
