@@ -76,19 +76,15 @@ Success : (Status Code: 200)
         "options": [
             {
                 "text": "`\"Just give Lydia pizza already!\"`",
-                "correct": true
             },
             {
                 "text": "`TypeError: not a function`",
-                "correct": false
             },
             {
                 "text": "`SyntaxError`",
-                "correct": false
             },
             {
                 "text": "`undefined`",
-                "correct": false
             }
         ]
     }
