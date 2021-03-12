@@ -1,8 +1,8 @@
 # Get Topics and proficiency
 GET `/api/topic/summary`
 
-* Header: 
-  * `Authorization: Bearer <Token>`
+PARAMS
+* Header: `Authorization: Bearer <Token>`
 
 RESPONSE 
 
@@ -63,4 +63,14 @@ Success : (Status Code: 200)
         }
     ]
 }
+```
+
+Failure : (Status Code: 400)
+
+```
+    {
+      error: true,
+      message: "Something Went Wrong",
+      reason: err,
+    }
 ```
