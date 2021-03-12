@@ -141,7 +141,7 @@ GET `/api/attempt/result/:attempt_id`
 
 PARAMS 
 * Header: `Bearer Token`
-* PARAMS: `quizId`
+* PARAMS: `attempt_id`
 
 RESPONSE 
 
