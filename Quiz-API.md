@@ -233,6 +233,7 @@ Success : (Status Code: 200)
                      "outcome" : (skipped/correct/wrong), "for MCQ || TF || SHORT"
                      "correct" : "answer", "for MCQ || TF || SHORT"
                      "response" : "User Response for SHORT || TF || MCQ if skipped will get Skipped",
+                     "explanation" : "explanation of the answer"
                   }
               ]
     }
