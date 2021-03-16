@@ -59,12 +59,8 @@ Success : (Status Code: 200)
             "_id": "603fb0b31eceff17197a18cf",
             "name": "EXPRESS",
             "icon":"./path",
-            "proficiency":{
-                "correct" : 5,
-                "wrong" : 5,
-                "skipped" : 5,
-             },
-            "totalNoOfQuestions": 10
+            "proficiency":[],
+            "totalNoOfQuestions": 0
         }
     ]
 }
