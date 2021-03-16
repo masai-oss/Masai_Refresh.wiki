@@ -19,7 +19,8 @@ Success : (Status Code: 200)
                 "correct" : 5,
                 "wrong" : 5,
                 "skipped" : 5,
-             }
+             },
+            "totalNoOfQuestions": 10
         },
         {
             "_id": "603fab2de066580e7f71b0f3",
@@ -29,7 +30,8 @@ Success : (Status Code: 200)
                 "correct" : 5,
                 "wrong" : 5,
                 "skipped" : 5,
-             }
+             },
+            "totalNoOfQuestions": 10
         },
         {
             "_id": "603fab3ae066580e7f71b0f4",
@@ -39,7 +41,8 @@ Success : (Status Code: 200)
                 "correct" : 5,
                 "wrong" : 5,
                 "skipped" : 5,
-             }
+             },
+            "totalNoOfQuestions": 10
         },
         {
             "_id": "603fabc06ce2880fd2936475",
@@ -49,7 +52,8 @@ Success : (Status Code: 200)
                 "correct" : 5,
                 "wrong" : 5,
                 "skipped" : 5,
-             }
+             },
+             "totalNoOfQuestions": 10
         },
         {
             "_id": "603fb0b31eceff17197a18cf",
@@ -59,7 +63,8 @@ Success : (Status Code: 200)
                 "correct" : 5,
                 "wrong" : 5,
                 "skipped" : 5,
-             }
+             },
+            "totalNoOfQuestions": 10
         }
     ]
 }
