@@ -249,7 +249,7 @@ Failure : (Status code: 400)
     }
 ```
 
-# Report questions
+# Report question
 POST `/api/question/report/:id` // user can report question only once.
 
 PARAMS 
