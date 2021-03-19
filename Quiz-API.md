@@ -258,7 +258,7 @@ PARAMS
 * Body: 
 ```
 {
-    reason: [unclear, wrong] // length : min 1, max 4,
+    reason: [question unclear, wrong options] // length : min 1, max 4,
     description: "Lorem ipsum, Lorem ipsum" // length : min 15, max: 255
 }
 ```
