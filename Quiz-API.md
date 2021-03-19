@@ -249,3 +249,36 @@ Failure : (Status code: 400)
     }
 ```
 
+# Report questions
+POST `/api/question/report/:id` // user can report question only once.
+
+PARAMS 
+* Header: `Bearer Token`
+* PARAMS: `Id` // question id
+* Body: 
+```
+{
+    reason: [unclear, wrong] // length : min 1, max 4,
+    description: "Lorem ipsum, Lorem ipsum" // length : min 15, max: 255
+}
+```
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+    { 
+       error: false, 
+       message: "Successfully Reported"
+    }
+```
+
+Failure : (Status code: 400)
+```
+    {
+      error: true,
+      message: "Something Went Wrong",
+      reason: err,
+    }
+```
+
