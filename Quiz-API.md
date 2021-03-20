@@ -78,7 +78,7 @@ Failure : (Status Code: 400)
 
 
 # Start Attempt
-POST `/api/attempt`
+POST `/api/attempt/create`
 
 PARAMS (Start Quiz)
 * Header: `Bearer <Token>`
