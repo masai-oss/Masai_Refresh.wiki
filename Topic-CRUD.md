@@ -14,17 +14,20 @@ Success : (Status Code: 200)
         {
             "_id": "603d296ad6e83884ebcb0149",
             "name": "CSS",
-            "icon": "./path"
+            "icon": "./path",
+            "questions" : [all questions]
         },
         {
             "_id": "603d51f8c9e277c4ad97be82",
             "name": "HTML",
             "icon": "./path"
+            "questions" : [all questions]
         },
         {
             "_id": "603dadd4f9f62e1ffacc407f",
             "name": "JAVASCRIPT",
-            "icon": "./path"
+            "icon": "./path",
+            "questions" : []
         }
     ]
 }
@@ -48,7 +51,8 @@ Success : (Status Code: 200)
     "data": {
         "_id": "603d51f8c9e277c4ad97be82",
         "name": "HTML",
-        "icon": "./path"
+        "icon": "./path",
+            "questions" : [all questions]
     }
 }
 ```
@@ -88,6 +92,7 @@ Success : (Status Code: 200)
         "_id": "603f97b5177f3ff20c119f05",
         "name": "HTML",
         "icon": "./path",
+        "questions" : [all questions]
     }
 }
 ```
