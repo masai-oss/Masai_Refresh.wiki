@@ -52,6 +52,40 @@
 
 
 
+# Toggle Verification on Question
+PATCH `/api/question/verify_toggle/:id`
+
+* Header: `Bearer <Token>`
+* Params: 
+```
+{
+    question_id: <question_id>
+}
+```
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+{
+    "error": true,
+    "message": "The toggle of verification has been successful",
+    "data": {
+        "verified": false
+    }
+}
+```
+
+Failure : (Status code: 400) - wrong question_id
+```
+{
+    "error": true,
+    "message": "CastError: Cast to ObjectId failed for value \"60526164d01862ed1350bfe\" at path \"_id\" for model \"topics\""
+}
+```
+
+
+
 # Add Question
 POST `/api/question/create/:topic`
 
