@@ -56,12 +56,7 @@
 PATCH `/api/question/verify_toggle/:id`
 
 * Header: `Bearer <Token>`
-* Params: 
-```
-{
-    question_id: <question_id>
-}
-```
+* Params: question_id
 
 RESPONSE 
 
