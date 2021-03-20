@@ -12,60 +12,22 @@ Success : (Status Code: 200)
     "error": false,
     "data": [
         {
-            "questions": [],
             "_id": "603d296ad6e83884ebcb0149",
             "name": "CSS",
             "icon": "./path"
+            "totalNoOfQuestions": 10
         },
         {
-            "questions": [
-                {
-                    "stats": {
-                        "alloted": 0,
-                        "skipped": 0,
-                        "correct": 0,
-                        "wrong": 0
-                    },
-                    "id": "2d05c90b-faed-4ca1-abb5-85510339cd89",
-                    "type": "MCQ",
-                    "statement": "What will be the output of the following JavaScript code? \n```javascript \n[1, 2, 3].map(num => {  \nif (typeof num === 'number') return;  \nreturn num * 2;});\n```",
-                    "explanation": "The above code snippet returns undefined.",
-                    "options": [
-                        {
-                            "text": "Prints the contents of each property of o",
-                            "correct": false
-                        },
-                        {
-                            "text": "Returns undefined",
-                            "correct": true
-                        }
-                    ]
-                }
-            ],
             "_id": "603d51f8c9e277c4ad97be82",
             "name": "HTML",
             "icon": "./path"
+            "totalNoOfQuestions": 10
         },
         {
-            "questions": [
-                {
-                    "stats": {
-                        "alloted": 1,
-                        "skipped": 2,
-                        "correct": 0,
-                        "wrong": 0
-                    },
-                    "id": "3dc5e8c0-b1a8-45d7-b9fd-aa95de9f3cb3",
-                    "type": "SHORT",
-                    "statement": "What is the difference between `canvas` and `svg`?",
-                    "answer": "* SVG has better scalability. So it can be printed with high quality at any resolution.\n* Canvas has poor scalability. Hence it is not suitable for printing on higher resolution",
-                    "explanation": "Block Test More shape Text",
-                    "options": []
-                }
-            ],
             "_id": "603dadd4f9f62e1ffacc407f",
             "name": "JAVASCRIPT",
             "icon": "./path"
+            "totalNoOfQuestions": 10
         }
     ]
 }
@@ -87,33 +49,10 @@ Success : (Status Code: 200)
 {
     "error": false,
     "data": {
-        "questions": [
-            {
-                "stats": {
-                    "alloted": 0,
-                    "skipped": 0,
-                    "correct": 0,
-                    "wrong": 0
-                },
-                "id": "2d05c90b-faed-4ca1-abb5-85510339cd89",
-                "type": "MCQ",
-                "statement": "What will be the output of the following JavaScript code? \n```javascript \n[1, 2, 3].map(num => {  \nif (typeof num === 'number') return;  \nreturn num * 2;});\n```",
-                "explanation": "The above code snippet returns undefined.",
-                "options": [
-                    {
-                        "text": "Prints the contents of each property of o",
-                        "correct": false
-                    },
-                    {
-                        "text": "Returns undefined",
-                        "correct": true
-                    }
-                ]
-            }
-        ],
         "_id": "603d51f8c9e277c4ad97be82",
         "name": "HTML",
         "icon": "./path"
+        "totalNoOfQuestions": 10
     }
 }
 ```
@@ -152,12 +91,13 @@ Success : (Status Code: 200)
         "questions": [],
         "_id": "603f97b5177f3ff20c119f05",
         "name": "HTML",
-        "icon": "./path"
+        "icon": "./path",
+        "totalNoOfQuestions": 10
     }
 }
 ```
 
-Failure : (Status code: 404) - When given wrong name
+Failure : (Status code: 404) - When given the wrong name
 ```
 {
     "error": true,
@@ -174,7 +114,7 @@ POST `/api/topic/create`
 ```
 {
     "name": "REACT",
-    "icon": "./path2"
+    "icon" : "image" // acceptable format of svg/png/jpeg recommend using SVG
 }
 ```
 
@@ -265,7 +205,7 @@ PATCH `/api/topic/:id`
 * Body
 ```
 {
-    "icon" : "/path667"
+    "icon" : "image" // acceptable format of svg/png/jpeg recommend using SVG
 }
 ```
 
@@ -288,62 +228,6 @@ FAILURE : (Status Code: 400) - If the topic id does not exist
         "value": "603fab3ae066580e7f71b0f",
         "path": "_id",
         "reason": {}
-    }
-}
-```
-
-# Replace a Topic
-PUT `/api/topic/:id`
-
-* Header: 
-  * `Authorization: Bearer <Token>`
-* Param
-  * `id: <topic_id>`
-* Body
-```
-{
-    "name" : "DS_ALGO",
-    "icon" : "/path667"
-}
-```
-
-
-RESPONSE 
-Success : (Status Code: 200)
-```
-{
-    "error": false,
-    "message": "The topic has been replaced"
-}
-```
-FAILURE : (Status Code: 400) - If the topic id does not exist
-```
-{
-    "error": true,
-    "message": {
-        "stringValue": "\"603fab2de066580e7f71b0f\"",
-        "kind": "ObjectId",
-        "value": "603fab2de066580e7f71b0f",
-        "path": "_id",
-        "reason": {}
-    }
-}
-```
-FAILURE : (Status Code: 400) - Duplicate Topic Name
-```
-{
-    "error": true,
-    "message": {
-        "driver": true,
-        "name": "MongoError",
-        "index": 0,
-        "code": 11000,
-        "keyPattern": {
-            "name": 1
-        },
-        "keyValue": {
-            "name": "REACT"
-        }
     }
 }
 ```
