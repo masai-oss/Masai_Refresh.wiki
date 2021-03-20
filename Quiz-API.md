@@ -182,33 +182,6 @@ Failure : (Status code: 400) - If all the questions for the quiz is exhausted
 
 
 
-# Quiz Mark Complete API
-
-PATCH `/api/attempt/quiz_complete/:attempt_id`
- 
-* Header: `Bearer <Token>`
-* Params: <attempt_id>
-
-RESPONSE 
-
-Success : (Status Code: 200)
-```
-{
-    "error": true,
-    "message": "The Quiz is marked complete"
-}
-```
-
-Failure : (Status code: 400) - wrong attempt_id
-```
-{
-    "error": true,
-    "message": "CastError: Cast to ObjectId failed for value \"60527b1b8a9cc80a08424d8\" at path \"_id\" for model \"submissions\""
-}
-```
-
-
-
 # Record Answers
 
 PATCH `/api/attempt/record`
