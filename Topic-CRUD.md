@@ -135,6 +135,8 @@ FAILURE : (Status Code: 409) - If the topic name already exists
 ```
 
 # Delete a Topic
+* ---- CURRENTLY THIS API IS NOT OPERATIONAL ----
+
 DELETE `/api/topic/:id`
 
 * Header: 
@@ -195,8 +197,8 @@ FAILURE : (Status Code: 400) - When Topic name does not match the available Enum
 }
 ```
 
-# Edit a Topic
-PATCH `/api/topic/:id`
+# Update Icon in Topic
+PATCH `/api/topic/icon/:id`
 
 * Header: 
   * `Authorization: Bearer <Token>`
