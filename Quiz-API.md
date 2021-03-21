@@ -254,7 +254,7 @@ Failure : (Status code: 400)
 ```
 
 # Report question
-POST `/api/question/report/:id` // user can report question only once.
+POST `/api/question/report/:id` // user can report a question only once.
 
 PARAMS 
 * Header: `Bearer Token`
