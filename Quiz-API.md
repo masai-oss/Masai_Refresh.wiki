@@ -129,18 +129,14 @@ Failure : (Status code: 400)
 
 # Next Question
 
-POST `/api/attempt/next`
-
-PARAMS 
+POST `/api/attempt/next?attempt_id=<attempt_id>&submission_id=<submission_id>&question_id=<question_id>`
+ 
 * Header: `Bearer <Token>`
-* Body: 
-```
-{
-    "submission_id" : "60527af38a9cc80a08424d80",
-    "attempt_id" : "60527af38a9cc80a08424d81",
-    "question_id" : "60525eb19d5730ea1acd6a0c"
-}
-```
+* Query Params:
+   *     <attempt_id>
+   *     <submission_id>
+   *     <question_id>
+
 
 RESPONSE 
 
