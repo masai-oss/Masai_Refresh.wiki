@@ -31,8 +31,8 @@ Failure : (Status code: 400)
     }
 ```
 
-# Get All Reports // Only accessed by Admin
-get `/api/question/report`
+# Get All Reports 
+get `/api/question/report` // Only accessed by Admin
 
 PARAMS 
 * Header: `Bearer Token`
@@ -87,7 +87,7 @@ Success : (Status Code: 200)
     }
 ```
 
-Success : (Status Code: 200) // iF no report present
+Success : (Status Code: 200) // If no report present
 
 ```
     {
@@ -104,9 +104,9 @@ Failure : (Status code: 400)
     }
 ```
 
-# Get Reported Question By Report Id // Only accessed by Admin
+# Get Reported Question By Report Id 
 
-GET `/api/question/reportedQuestion/:id`
+GET `/api/question/reportedQuestion/:id` // Only accessed by Admin
 
 PARAMS 
 * Header: `Bearer Token`
