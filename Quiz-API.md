@@ -129,7 +129,7 @@ Failure : (Status code: 400)
 
 # Next Question
 
-POST `/api/attempt/next?attempt_id=<attempt_id>&submission_id=<submission_id>&question_id=<question_id>`
+GET `/api/attempt/next?attempt_id=<attempt_id>&submission_id=<submission_id>&question_id=<question_id>`
  
 * Header: `Bearer <Token>`
 * Query Params:
