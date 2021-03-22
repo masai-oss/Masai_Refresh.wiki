@@ -248,37 +248,3 @@ Failure : (Status code: 400)
       reason: err,
     }
 ```
-
-# Report question
-POST `/api/question/report/:id` // user can report a question only once.
-
-PARAMS 
-* Header: `Bearer Token`
-* PARAMS: `Id` // question id
-* Body: 
-```
-{
-    reason: ["Question Unclear", "Wrong Options", "Insufficient Data", "Explanation not clear"] // length : min 1, max 4,
-    description: "Lorem ipsum, Lorem ipsum" // length : min 15, max: 255
-}
-```
-
-RESPONSE 
-
-Success : (Status Code: 200)
-```
-    { 
-       error: false, 
-       message: "Successfully Reported"
-    }
-```
-
-Failure : (Status code: 400)
-```
-    {
-      error: true,
-      message: "Something Went Wrong",
-      reason: err,
-    }
-```
-
