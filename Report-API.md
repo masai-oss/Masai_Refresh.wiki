@@ -32,7 +32,7 @@ Failure : (Status code: 400)
 ```
 
 # Get All Reports 
-get `/api/question/report` // Only accessed by Admin
+GET `/api/question/report` // Only accessed by Admin
 
 PARAMS 
 * Header: `Bearer Token`
@@ -129,3 +129,36 @@ Failure : (Status code: 400)
       reason: err,
     }
 ```
+
+# Solve Report
+
+PATCH `/api/question/solveReport/:id` // Only accessed by Admin
+
+PARAMS 
+* Header: `Bearer Token`
+* Params: `Id` // Report Id
+* Body: 
+```
+{
+    "description": "Statement mentioning solution reason"
+}
+```
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+    { 
+       error: false, 
+       "message": "Report solved successfully"
+    }
+```
+
+Failure : (Status code: 400)
+```
+    {
+      error: true,
+      reason: err,
+    }
+```
+
