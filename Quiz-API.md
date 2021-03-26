@@ -127,9 +127,9 @@ Failure : (Status code: 400)
 
 
 
-# Next Question
+# Get Question based on attempt
 
-GET `/api/attempt/next?attempt_id=<attempt_id>&submission_id=<submission_id>&question_id=<question_id>`
+GET `/api/attempt/question?attempt_id=<attempt_id>&submission_id=<submission_id>&question_id=<question_id>`
  
 * Header: `Bearer <Token>`
 * Query Params:
@@ -187,12 +187,13 @@ PARAMS
 * Body: 
 ```
 {
-    "submission_id": "6048fcbcd7505905c146a8f1",
-    "attempt_id": "60495586ac27797b8d3f40d5",
+    "submission_id": "60527af38a9cc80a08424d80",
+    "attempt_id": "60527af38a9cc80a08424d81",
+    "question_id": "60525eb19d5730ea1acd6a10",
     "answer_type" : "MCQ",
-    "response" : "something", // short => -1 is not recorded. Note: This is for SHORT type questions
-    "selected" : 2, // Number => -1 if not recorded // Need only the index of the selected answer. Note: This is for MCQ type questions
-    "decision" : false // boolean => -1 if not recorded. Note: This is for T/F type questions
+    "response" : "something",   // short => -1 is not recorded. Note: This is for SHORT type questions
+    "selected" : 2,             // Number => -1 if not recorded // Need only the index of the selected answer. Note: This is for MCQ type questions
+    "decision" : false          // boolean => -1 if not recorded. Note: This is for T/F type questions
 }
 ```
 
