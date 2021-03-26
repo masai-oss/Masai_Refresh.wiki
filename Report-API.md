@@ -8,7 +8,7 @@ PARAMS
 ```
 {
     reason: ["Question Unclear", "Wrong Options", "Insufficient Data", "Explanation not clear"] // length : min 1, max 4,
-    description: "Lorem ipsum, Lorem ipsum" // length : min 15, max: 255
+    description: "Lorem ipsum, Lorem ipsum" // length : min 1, max: 255
 }
 ```
 
