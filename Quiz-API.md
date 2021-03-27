@@ -6,6 +6,8 @@ PARAMS
 
 RESPONSE 
 
+ `last attempt data will only be present if proficiency consist of data`
+
 Success : (Status Code: 200)
 ```
 {
