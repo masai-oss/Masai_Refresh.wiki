@@ -20,6 +20,13 @@ Success : (Status Code: 200)
                 "wrong" : 5,
                 "skipped" : 5,
              },
+             "lastAttempt": { // last attempt data will only be present if proficiency consist of data
+                "alloted": 5,
+                "skipped": 2,
+                "correct": 0,
+                "wrong": 3,
+                "time": 0
+            }
             "totalNoOfQuestions": 10
         },
         {
@@ -31,6 +38,13 @@ Success : (Status Code: 200)
                 "wrong" : 5,
                 "skipped" : 5,
              },
+             "lastAttempt": {
+                "alloted": 5,
+                "skipped": 2,
+                "correct": 0,
+                "wrong": 3,
+                "time": 0
+            }
             "totalNoOfQuestions": 10
         },
         {
@@ -42,6 +56,13 @@ Success : (Status Code: 200)
                 "wrong" : 5,
                 "skipped" : 5,
              },
+            "lastAttempt": {
+                "alloted": 5,
+                "skipped": 2,
+                "correct": 0,
+                "wrong": 3,
+                "time": 0
+            }
             "totalNoOfQuestions": 10
         },
         {
@@ -53,6 +74,13 @@ Success : (Status Code: 200)
                 "wrong" : 5,
                 "skipped" : 5,
              },
+            "lastAttempt": {
+                "alloted": 5,
+                "skipped": 2,
+                "correct": 0,
+                "wrong": 3,
+                "time": 0
+            }
              "totalNoOfQuestions": 10
         },
         {
