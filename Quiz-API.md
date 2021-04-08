@@ -18,6 +18,7 @@ Success : (Status Code: 200)
             "name": "HTML",
             "icon":"./path",
             "proficiency":{
+                "alloted": 85,
                 "correct" : 5,
                 "wrong" : 5,
                 "skipped" : 5,
@@ -36,6 +37,7 @@ Success : (Status Code: 200)
             "name": "DS_ALGO",
             "icon":"./path",
             "proficiency":{
+                "alloted": 85,
                 "correct" : 5,
                 "wrong" : 5,
                 "skipped" : 5,
@@ -54,6 +56,7 @@ Success : (Status Code: 200)
             "name": "CSS",
             "icon":"./path",
             "proficiency":{
+                "alloted": 85,
                 "correct" : 5,
                 "wrong" : 5,
                 "skipped" : 5,
@@ -72,6 +75,7 @@ Success : (Status Code: 200)
             "name": "REACT",
             "icon":"./path",
             "proficiency":{
+                "alloted": 85,
                 "correct" : 5,
                 "wrong" : 5,
                 "skipped" : 5,
