@@ -48,6 +48,13 @@ Failure
     "message" : "Send topic id"
 }
 ```
+* if the topic id is not valid (Status code: 400)
+```
+{
+    "error": true,
+    "message": "Invalid topic id"
+}
+```
 * if there is an internal server error (Status code: 500)
 ```
 {
