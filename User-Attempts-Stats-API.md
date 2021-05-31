@@ -1,9 +1,9 @@
 # Get the stats of all attempts topic-wise
-GET `/api/stats/topic_attempts_stats/:submission_id` 
+GET `/api/stats/topic_attempts_stats/:topic_id` 
 
 PARAMS
 * Header : `Bearer Token`
-* Params : `submission id`
+* Params : `topic id`
 
 RESPONSE
 Success (Status Code: 200)
@@ -22,7 +22,6 @@ Success (Status Code: 200)
     "started_attempts": true,
     "topic_attempt_stats": [
         {
-            "submission_id": "60b489ac83436699ea3655d3",
             "attempt_id": "60b489ac83436699ea3655cd",
             "correct": 0,
             "skipped": 5,
@@ -31,7 +30,6 @@ Success (Status Code: 200)
             "date": "31/05/2021, 12:30:41"
         },
         {
-            "submission_id": "60b489ac83436699ea3655d3",
             "attempt_id": "60b489ac83436699ea3655ce",
             "correct": 3,
             "skipped": 2,
@@ -42,7 +40,15 @@ Success (Status Code: 200)
     ]
 }
 ```
-Failure (Status code: 500)
+Failure 
+* if there is no topic id in the params (Status code: 400)
+```
+{
+    "error" : true,
+    "message" : "Send topic id"
+}
+```
+* if there is an internal server error (Status code: 500)
 ```
 {
     "error": true,
