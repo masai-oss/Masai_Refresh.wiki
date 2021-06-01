@@ -40,6 +40,7 @@ Success (Status Code: 200)
     ]
 }
 ```
+RESPONSE
 Failure 
 * if there is no topic id in the params (Status code: 400)
 ```
