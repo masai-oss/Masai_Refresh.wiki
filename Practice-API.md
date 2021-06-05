@@ -215,6 +215,13 @@ Failure
     "message": "Invalid question id"
 }
 ```
+* If question id doesn't match with any question (Status code: 400)
+```
+{
+    "error": true,
+    "message": "No such question id"
+}
+```
 * Others (Status code: 500)
 ```
 {
