@@ -7,8 +7,8 @@ PARAMS
 
 RESPONSE
 
-Success (Status Code: 200)
-* if the user hasn't attempted any quiz before on that respective topic,
+Success 
+* If the user hasn't attempted any quiz before on that respective topic (Status Code: 200)
 ```
 {
     "error": false,
@@ -16,7 +16,7 @@ Success (Status Code: 200)
     "topic_attempt_stats": null
 }
 ```
-* if the user has attempted any quiz before on that respective topic,
+* If the user has attempted any quiz before on that respective topic (Status Code: 200)
 ```
 {
     "error": false,
@@ -43,21 +43,28 @@ Success (Status Code: 200)
 ```
 RESPONSE
 Failure 
-* if there is no topic id in the params (Status code: 400)
+* If there is no topic id in the params (Status code: 400)
 ```
 {
     "error" : true,
     "message" : "Send topic id"
 }
 ```
-* if the topic id is not valid (Status code: 400)
+* If the topic id is not valid mongo id (Status code: 400)
 ```
 {
     "error": true,
     "message": "Invalid topic id"
 }
 ```
-* if there is an internal server error (Status code: 500)
+* If topic id doesn't match with any topic (Status code: 400)
+```
+{
+    "error": true,
+    "message": "No such topic id"
+}
+```
+* If there is an internal server error (Status code: 500)
 ```
 {
     "error": true,
