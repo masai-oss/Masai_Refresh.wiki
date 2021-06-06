@@ -1,3 +1,42 @@
+# Get all available topics
+**GET `/api/practice/topics`**
+
+PARAMS
+* Header : `Bearer <Token>`
+
+RESPONSE
+
+Success (Status code: 200)
+```
+{
+    "error": false,
+    "data": [
+        {
+            "_id": "60bc997c946b8458d607d9d2",
+            "name": "JAVASCRIPT",
+            "icon": "2021-04-02T09:36:50.961Zjavascript.svg",
+            "total_questions": 420
+        },
+        {
+            "_id": "60bc99c02fa23a596f1d69d1",
+            "name": "REACT",
+            "icon": "2021-04-02T08:01:56.310Zreact.svg",
+            "total_questions": 327
+        }
+    ]
+}
+```
+Failure (Status Code: 500)
+```
+{
+   "error" : true,
+   "message" : "Something went wrong",
+   "reason" : err
+}
+```
+
+***
+
 # Start Practice
 **POST `/api/practice/create`**
 
