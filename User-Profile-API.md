@@ -46,7 +46,7 @@ Failure (Status Code: 500)
 ***
 
 # Get bookmark details for a topic
-**GET**`/api/user_profile/topicwise_bookmarks`
+**POST**`/api/user_profile/topicwise_bookmarks`
 
 PARAMS
 * Header: `Bearer <Token>`
