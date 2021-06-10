@@ -185,6 +185,7 @@ Success (Status code: 200)
 ```
 {
     "error": false,
+    "bookmark_flag": false,
     "message": "Action successful"
 }
 ```
@@ -242,6 +243,7 @@ Success (Status code: 200)
 ```
 {
     "error": false,
+    "like_flag": true,
     "message": "Action successful"
 }
 ```
