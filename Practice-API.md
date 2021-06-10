@@ -101,7 +101,7 @@ Failure:
 ***
 
 # Get Question
-**GET `/api/practice/question`**
+**POST `/api/practice/question`**
 
 PARAMS
 * Headers: `Bearer <Token>`
