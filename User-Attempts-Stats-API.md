@@ -64,7 +64,7 @@ Failure
     "message": "No such topic id"
 }
 ```
-* If there is an internal server error (Status code: 500)
+* Others (Status code: 500)
 ```
 {
     "error": true,
