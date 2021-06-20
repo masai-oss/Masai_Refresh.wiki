@@ -278,3 +278,72 @@ Failure
    "reason" : err
 }
 ```
+
+***
+
+# Report question
+(Note: A user can report a question only once)
+
+**POST `/api/practice/report/:question_id`** 
+
+
+PARAMS 
+* Header: `Bearer Token`
+* Params: `question_id`
+* Body: 
+```
+{
+    reason: ["Question Unclear", "Insufficient Data", "Explanation not clear", "Others"]       // length : min 1, max 4,
+    description: "Lorem ipsum, Lorem ipsum"                                                           // length : min 1, max: 255
+}
+```
+
+RESPONSE 
+
+Success
+* If the user hasn't reported the same question previously (Status Code: 200)
+```
+    { 
+       error: false, 
+       message: "Question reported successfully"
+    }
+```
+* If the user had reported the same question previously (Status Code: 200)
+```
+    { 
+       error: false, 
+       message: "You already reported the question"
+    }
+```
+
+Failure 
+* If request body validation failure (Status code: 400)
+```
+{
+    "error": true,
+    "message": error         // relevant message explaining the error
+}
+```
+* If question id is not a valid mongo id (Status code: 400)
+```
+{
+    "error": true,
+    "message": "Invalid question id"
+}
+```
+* If question id doesn't match with any question (Status code: 400)
+```
+{
+    "error": true,
+    "message": "No such question id"
+}
+```
+* Others (Status code: 500)
+```
+    {
+      error: true,
+      message: "Something went wrong",
+      reason: err,
+    }
+```
+
