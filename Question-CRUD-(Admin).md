@@ -56,7 +56,7 @@
 PATCH `/api/question/toggleVerify/:type/:id`
 
 * Header: `Bearer <Token>`
-* Params: `type, question_id`
+* Params: `type, id`
 
 RESPONSE 
 
@@ -144,9 +144,9 @@ GET `/api/question/byTopic/:topic/?page=1&limit=10&reportedFilter=false&disabled
 
 PARAMS 
 * Header: `Bearer Token`
-* Params: `Topic`
+* Params: `topic`
 * Query: `page, limit, reportedFilter, disabledFilter`
-* Default Values: `Page = 1, Limit = 10, reportedFilter = false, disabledFilter = false`
+* Default Values: `page = 1, limit = 10, reportedFilter = false, disabledFilter = false`
 
 
 RESPONSE 
@@ -175,7 +175,7 @@ PATCH `/api/question/update/:topic/:id`
 
 PARAMS
 * Header: `Bearer Token`
-* Params: `Topic`
+* Params: `topic`
 * Body: `Any One of Question Structure (MCQ || TF || SHORT) and should pass the stats`
 
 
@@ -203,7 +203,7 @@ PATCH `api/question/toggleDisable/:type/:id`
 
 PARAMS
 * Header: `Bearer Token`
-* Params: `type, Id`
+* Params: `type, id`
 
 RESPONSE 
 
@@ -231,8 +231,8 @@ GET `/api/question/all/?page=1&limit=5&reportedFilter=false&disabledFilter=false
 
 PARAMS
 * Header: `Bearer Token`
-* Query: `Page, Limit, reportedFilter, disabledFilter`
-* Default Values: `Page = 1, Limit = 10, reportedFilter = false, disabledFilter = false`
+* Query: `page, limit, reportedFilter, disabledFilter`
+* Default Values: `page = 1, limit = 10, reportedFilter = false, disabledFilter = false`
 
 RESPONSE 
 
