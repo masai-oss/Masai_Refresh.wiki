@@ -52,35 +52,6 @@
 
 
 
-# Toggle Verification on Question
-PATCH `/api/question/toggleVerify/:type/:id`
-
-* Header: `Bearer <Token>`
-* Params: `type, id`
-
-RESPONSE 
-
-Success : (Status Code: 200)
-```
-{
-    "error": true,
-    "message": "The toggle of verification has been successful",
-    "data": {
-        "verified": false
-    }
-}
-```
-
-Failure : (Status code: 400) - wrong question_id
-```
-{
-    "error": true,
-    "message": "CastError: Cast to ObjectId failed for value \"60526164d01862ed1350bfe\" at path \"_id\" for model \"topics\""
-}
-```
-
-
-
 # Add Question
 POST `/api/question/create/:topic`
 
@@ -109,122 +80,8 @@ Failure : (Status code: 400)
 ```
 
 
-# Get Question By Id
-
-GET `/api/question/byId/:type/:id`
-
-PARAMS 
-* Header: `Bearer Token`
-* Params: `type, Id`
-
-RESPONSE 
-
-Success : (Status Code: 200)
-```
-    { 
-       error: false, 
-       message: "Question found successfully",
-       question: question(SHORT || TF || MCQ || LONG) 
-    }
-```
-
-Failure : (Status code: 400)
-```
-    {
-      error: true,
-      message: "Something Went Wrong",
-      reason: err,
-    }
-```
-
-# Get Questions By Topic
-GET `/api/question/byTopic/:topic/?page=1&limit=10&reportedFilter=false&disabledFilter=false`
-
-* Get all Question in the Topic
-
-PARAMS 
-* Header: `Bearer Token`
-* Params: `topic`
-* Query: `page, limit, reportedFilter, disabledFilter`
-* Default Values: `page = 1, limit = 10, reportedFilter = false, disabledFilter = false`
 
 
-RESPONSE 
-
-Success : (Status Code: 200)
-```
-    { 
-       error: false, 
-       message: "Question found successfully",
-       question: question(SHORT && TF && MCQ && LONG) 
-    }
-```
-
-Failure : (Status code: 400)
-```
-    {
-      error: true,
-      message: "Something Went Wrong",
-      reason: err,
-    }
-```
-
-# Update Question
-
-PATCH `/api/question/update/:topic/:id`
-
-PARAMS
-* Header: `Bearer Token`
-* Params: `topic`
-* Body: `Any One of Question Structure (MCQ || TF || SHORT) and should pass the stats`
-
-
-Success : (Status Code: 200)
-```
-    { 
-       error: false, 
-       message: " `Topic` Question updated Successfully"
-       question: question(SHORT || TF || MCQ)
-    }
-```
-
-Failure : (Status code: 400)
-```
-    {
-      error: true,
-      message: "Something Went Wrong",
-      reason: err,
-    }
-```
-
-
-# Toggle Disable Status of a Question
-PATCH `api/question/toggleDisable/:type/:id`
-
-PARAMS
-* Header: `Bearer Token`
-* Params: `type, id`
-
-RESPONSE 
-
-Success : (Status Code: 200)
-```
-    {
-    "error": false,
-    "message": "successful",
-    "data": {
-        "disabled": true
-    }
-}
-```
-
-Failure : (Status code: 400)
-```
-    {
-    "error": true,
-    "message": err
-}
-```
 
 # Get All Questions
 GET `/api/question/all/?page=1&limit=5&reportedFilter=false&disabledFilter=false`
@@ -283,3 +140,162 @@ Failure : (Status code: 400)
       reason: err,
     }
 ```
+
+
+
+
+
+# Get Questions By Topic
+GET `/api/question/byTopic/:topic/?page=1&limit=10&reportedFilter=false&disabledFilter=false`
+
+* Get all Question in the Topic
+
+PARAMS 
+* Header: `Bearer Token`
+* Params: `topic`
+* Query: `page, limit, reportedFilter, disabledFilter`
+* Default Values: `page = 1, limit = 10, reportedFilter = false, disabledFilter = false`
+
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+    { 
+       error: false, 
+       message: "Question found successfully",
+       question: question(SHORT && TF && MCQ && LONG) 
+    }
+```
+
+Failure : (Status code: 400)
+```
+    {
+      error: true,
+      message: "Something Went Wrong",
+      reason: err,
+    }
+```
+
+
+
+
+# Get Question By Id
+
+GET `/api/question/byId/:type/:id`
+
+PARAMS 
+* Header: `Bearer Token`
+* Params: `type, Id`
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+    { 
+       error: false, 
+       message: "Question found successfully",
+       question: question(SHORT || TF || MCQ || LONG) 
+    }
+```
+
+Failure : (Status code: 400)
+```
+    {
+      error: true,
+      message: "Something Went Wrong",
+      reason: err,
+    }
+```
+
+
+
+# Toggle Verification on Question
+PATCH `/api/question/toggleVerify/:type/:id`
+
+* Header: `Bearer <Token>`
+* Params: `type, id`
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+{
+    "error": true,
+    "message": "The toggle of verification has been successful",
+    "data": {
+        "verified": false
+    }
+}
+```
+
+Failure : (Status code: 400) - wrong question_id
+```
+{
+    "error": true,
+    "message": "CastError: Cast to ObjectId failed for value \"60526164d01862ed1350bfe\" at path \"_id\" for model \"topics\""
+}
+```
+
+
+
+# Toggle Disable Status of a Question
+PATCH `api/question/toggleDisable/:type/:id`
+
+PARAMS
+* Header: `Bearer Token`
+* Params: `type, id`
+
+RESPONSE 
+
+Success : (Status Code: 200)
+```
+    {
+    "error": false,
+    "message": "successful",
+    "data": {
+        "disabled": true
+    }
+}
+```
+
+Failure : (Status code: 400)
+```
+    {
+    "error": true,
+    "message": err
+}
+```
+
+
+
+# Update Question
+
+PATCH `/api/question/update/:topic/:id`
+
+PARAMS
+* Header: `Bearer Token`
+* Params: `topic`
+* Body: `Any One of Question Structure (MCQ || TF || SHORT) and should pass the stats`
+
+
+Success : (Status Code: 200)
+```
+    { 
+       error: false, 
+       message: " `Topic` Question updated Successfully"
+       question: question(SHORT || TF || MCQ)
+    }
+```
+
+Failure : (Status code: 400)
+```
+    {
+      error: true,
+      message: "Something Went Wrong",
+      reason: err,
+    }
+```
+
+
+
