@@ -49,7 +49,14 @@
     }
 
 ```
-
+* LONG Question
+```
+   {
+      "type": "LONG",
+       statement: "What are the possible ways to create objects in JavaScript"
+       answer: "There are many ways to create objects in javascript as 1.  **Ob..."
+}
+```
 
 
 # Add Question
