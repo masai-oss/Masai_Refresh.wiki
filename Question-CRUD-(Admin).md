@@ -53,10 +53,10 @@
 
 
 # Toggle Verification on Question
-PATCH `/api/question/verify_toggle/:id`
+PATCH `/api/question/toggleVerify/:type/:id`
 
 * Header: `Bearer <Token>`
-* Params: question_id
+* Params: `type, question_id`
 
 RESPONSE 
 
@@ -111,11 +111,11 @@ Failure : (Status code: 400)
 
 # Get Question By Id
 
-GET `/api/question/byId/:id`
+GET `/api/question/byId/:type/:id`
 
 PARAMS 
 * Header: `Bearer Token`
-* Params: `Id`
+* Params: `type, Id`
 
 RESPONSE 
 
@@ -124,7 +124,7 @@ Success : (Status Code: 200)
     { 
        error: false, 
        message: "Question found successfully",
-       question: question(SHORT || TF || MCQ) 
+       question: question(SHORT || TF || MCQ || LONG) 
     }
 ```
 
@@ -138,13 +138,16 @@ Failure : (Status code: 400)
 ```
 
 # Get Questions By Topic
-GET `/api/question/byTopic/:topic`
+GET `/api/question/byTopic/:topic/?page=1&limit=10&reportedFilter=false&disabledFilter=false`
 
 * Get all Question in the Topic
 
 PARAMS 
 * Header: `Bearer Token`
 * Params: `Topic`
+* Query: `page, limit, reportedFilter, disabledFilter`
+* Default Values: `Page = 1, Limit = 10, reportedFilter = false, disabledFilter = false`
+
 
 RESPONSE 
 
@@ -153,7 +156,7 @@ Success : (Status Code: 200)
     { 
        error: false, 
        message: "Question found successfully",
-       question: question(SHORT && TF && MCQ) 
+       question: question(SHORT && TF && MCQ && LONG) 
     }
 ```
 
@@ -195,40 +198,41 @@ Failure : (Status code: 400)
 ```
 
 
-# Delete Question
-DELETE `api/question/delete/:topic/:id`
+# Toggle Disable Status of a Question
+PATCH `api/question/toggleDisable/:type/:id`
 
 PARAMS
 * Header: `Bearer Token`
-* Params: `Topic, Id`
+* Params: `type, Id`
 
 RESPONSE 
 
 Success : (Status Code: 200)
 ```
-    { 
-       error: false, 
-       message: " `Topic` Question deleted successfully",
+    {
+    "error": false,
+    "message": "successful",
+    "data": {
+        "disabled": true
     }
+}
 ```
 
 Failure : (Status code: 400)
 ```
     {
-      error: true,
-      message: "Something Went Wrong",
-      reason: err,
-    }
+    "error": true,
+    "message": err
+}
 ```
 
 # Get All Questions
-GET `/api/question/all/?page=1&limit=5`
+GET `/api/question/all/?page=1&limit=5&reportedFilter=false&disabledFilter=false`
 
 PARAMS
 * Header: `Bearer Token`
-* Query: `Page, Limit`
-
-* Default Value Page = 1 Limit = 10
+* Query: `Page, Limit, reportedFilter, disabledFilter`
+* Default Values: `Page = 1, Limit = 10, reportedFilter = false, disabledFilter = false`
 
 RESPONSE 
 
