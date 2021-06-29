@@ -311,15 +311,14 @@ Failure
 
 ***
 
-# Reset user password
-**POST `/api/auth/password_reset`**
+# Verify password reset OTP
+**POST `/api/auth/password_reset/verify_otp`**
 
 PARAMS
 - Body
 ```
 {
     "email": "abc@gmail.com",
-    "new_password": "aaaaaaaa",
     "OTP": "000000"
 }
 ```
@@ -329,7 +328,10 @@ Success (Status Code: 200)
 ```
 {
     "error": false,
-    "message": "Password changed successfully"
+    "data": {
+        "message": "OTP verified successfully",
+        "temporary_pass": "eyJhbGciOiJIUzI1NiIsInR5cC"
+    }
 }
 ```
 Failure
@@ -337,7 +339,7 @@ Failure
 ```
 {
     "error": true,
-    "message": error         // relevant message explaining the error
+    "message": "Send both email and otp"
 }
 ```
 - If no such user email (Status code: 400)
@@ -366,6 +368,68 @@ Failure
 {
     "error": true,
     "message": "Invalid OTP"
+}
+```
+- Others (Status code: 500)
+```
+{
+    "error": true,
+    "message": "Something went wrong",
+    "reason": err
+}
+```
+
+
+***
+
+
+# Reset user password
+**POST `/api/auth/password_reset`**
+
+PARAMS
+- Body
+```
+{
+    "new_password": "aaaaaaaa",
+    "pass": "eyJhbGciOiJIUzI1erthbuhbdck"
+}
+```
+RESPONSE
+
+Success (Status Code: 200)
+```
+{
+    "error": false,
+    "message": "Password changed successfully"
+}
+```
+Failure
+- If request body validation failure (Status code: 400)
+```
+{
+    "error": true,
+    "message": error         // relevant message explaining the error
+}
+```
+- If the pass is not valid (Status code: 400)
+```
+{
+    "error": true,
+    "message": "Invalid pass or pass expired"
+}
+```
+- If no such user email (Status code: 400)
+```
+{
+    "error": true,
+    "message": "Invalid email"
+}
+```
+- If the password reset request not initiated or the password had already been reset for that request
+```
+{
+    "error": true,
+    "message": "Already reset or password reset request hasn't been initiated"
 }
 ```
 - Others (Status code: 500)
